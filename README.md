@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# KonqoraCoach
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Adaptive exam preparation for Iranian Konkur candidates, personalizing daily study priorities, practice, review, and explanations based on learner performance and remaining time.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Preparing for the Konkur exam requires candidates to manage a large curriculum, assess their current understanding, decide what to study next, and balance practice and review against the time remaining. A fixed study plan may not reflect a learner's changing performance or available time.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+KonqoraCoach is an exploratory exam-preparation concept for adapting daily study priorities, practice, review, and explanations to the candidate's learning context and time remaining.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Learner-performance context:** organize practice results and learning signals relevant to a candidate's current preparation.
+- **Adaptive daily priorities:** help candidates decide what to study next based on performance and remaining time.
+- **Practice:** provide exam-relevant practice opportunities within the Konkur preparation context.
+- **Review:** help candidates revisit topics and questions that need further work.
+- **Explanations:** provide learning explanations tied to the relevant subject and practice context.
+- **Progress feedback:** make study activity and changes in preparation visible to candidates and, where appropriate, parents or educators.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that learning efficacy, rank improvement, admission success, or exam outcomes have been validated.
+
+## Product boundaries still to validate
+
+The concept focuses on adaptive preparation for Iran's Konkur exam. It is not generic tutoring, a flashcard-only product, or a broad learning-management platform.
+
+Study priorities and explanations are learning support, not official exam guidance or a replacement for teachers and qualified educators. The product cannot guarantee a particular score, rank, admission result, or educational outcome.
+
+The first candidate age group, parent/teacher role, curriculum coverage, content-validation process, and student-data permissions remain open for discovery.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No learning model, provider, data model, architecture, integration, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not KonqoraCoach product functionality.
 
 ## Why this exists
 
